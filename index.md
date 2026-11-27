@@ -53,6 +53,7 @@ Studied the relationships among markets, institutions, technology, and public po
 ## Completed Projects 
 
 - [How I Built My GitHub Pages E-Portfolio](/eportfolio_guide/)
+- [OM 620 Assignments 1 and 2: Transaction Analysis and Safety Stock](/om620_assignments/)
 
 ## Relevant Skills 
 
