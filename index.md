@@ -11,6 +11,15 @@ San Marcos, California
 
 I am pursuing a Master of Science in Supply Chain Analytics at California State University San Marcos, building on my B.A. in Political Economy from UC Berkeley. My experience managing day-to-day operations for my family's landscaping business includes scheduling, pricing, cost tracking, and client communication. I am interested in combining that practical experience with data analysis to improve business decisions, with a particular interest in how technology, trade, and geopolitical risk affect supply chains.
 
+## Projects
+
+- [Transportation Cost Estimation and Forecasting · OM 621](/om621_assignments/)  
+  I used Python and Power BI to study invoice delays and forecast freight costs by shipping month.
+- [Safety Stock Calculation · OM 620](/om620_assignments/)  
+  Our team compared safety stock estimates for 375 products at three service levels.
+- [How I Built My GitHub Pages E-Portfolio](/eportfolio_guide/)  
+  My step-by-step guide to setting up this site with GitHub Pages and Markdown.
+
 ## Work Experience 
 
 ### Operations - Family Landscaping Business 
@@ -49,11 +58,6 @@ Developing skills in data analysis, business forecasting, and enterprise systems
 *Concentration: Technology and Finance*
 
 Studied the relationships among markets, institutions, technology, and public policy, providing a foundation for understanding the broader forces shaping business and supply chains.
-
-## Completed Projects 
-
-- [How I Built My GitHub Pages E-Portfolio](/eportfolio_guide/)
-- [OM 620 Assignments 1 and 2: Transaction Analysis and Safety Stock](/om620_assignments/)
 
 ## Relevant Skills 
 
