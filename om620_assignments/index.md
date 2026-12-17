@@ -51,4 +51,4 @@ How much inventory should we keep on hand to cover uncertain demand during reple
 
 The smallest normal estimate was 32.94 units for `FE8A9BBE`. For `084B19C4`, the largest, the normal estimate was 353.14 units and the empirical estimate was 279.63. When we compared the orders for this SKU, the average quantity was 9.72 units for a 14-day lead time, 23.12 units for 21 days and 90.78 units for 28 days. Given that difference, I would calculate safety stock separately for each lead time. I would also test daily demand before using the course calculation for purchasing, since it combines per-order variability with lead time in days.
 
-[How to reproduce the results](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/notebook/README.md) · [Back to my portfolio](/)
+[How to reproduce the results](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/README.md#running-the-notebook) · [Back to my portfolio](/)
