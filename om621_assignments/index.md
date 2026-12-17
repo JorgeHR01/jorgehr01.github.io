@@ -143,7 +143,7 @@ I included the Dallas shipment in the November 2023 total because I grouped cost
 
 ## Opening the notebook and dashboard
 
-1. Download the repository and keep the `data`, `notebook`, `plots`, and `pbi` folders together.
+1. Download the [OM 621 Assignments repository](https://github.com/JorgeHR01/OM-621-Assignments) and keep the `data`, `notebook`, `plots`, and `pbi` folders together.
 2. Open [assignment_2.ipynb](https://github.com/JorgeHR01/OM-621-Assignments/blob/main/notebook/assignment_2.ipynb) in VS Code or Jupyter with pandas and plotnine installed. Run the cells in order from the `notebook` folder. The notebook reads `../data/tr_data_22_24.csv` and saves the final visualizations in `../plots/`.
 3. Open [transportation_costs.pbix](https://github.com/JorgeHR01/OM-621-Assignments/blob/main/pbi/transportation_costs.pbix) in Power BI Desktop on Windows. The report includes the imported data. To refresh it, point each of the three sources to its matching CSV in [data](https://github.com/JorgeHR01/OM-621-Assignments/tree/main/data/).
 
