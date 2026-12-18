@@ -16,7 +16,7 @@ I started with my GitHub account, `jorgehr01`, and a repository named `jorgehr01
 
 ### Working With the Files Locally
 
-I worked with a local copy of the repository so I could edit the files on my computer. GitHub Desktop and Visual Studio Code are two ways to manage the repository and its files. Once the changes are saved locally via Visual Studio, they still need to be committed and pushed through GitHub Desktop before they appear on GitHub. Saving a file on my computer by itself does not update the website.
+I worked with a local copy of the repository so I could edit the files on my computer. GitHub Desktop and Visual Studio Code are two ways to manage the repository and its files. Once the changes are saved locally in VS code, they still need to be committed and pushed through GitHub Desktop before they appear on GitHub. Saving a file on my computer by itself does not update the website.
 
 ## 2. Adding the Minimal Theme
 
@@ -50,7 +50,7 @@ I did not rename my picture to `logo.png`; I changed the image path to my Gradua
 
 ### Updating `index.md`
 
-The root `index.md` file contains the main page of the portfolio. I replaced the sample theme content with information about my education, work experience, and skills. I organized the page similarly to a resume, starting with my name and summary, followed by work experience, education, projects, and skills.
+The root `index.md` file contains the main page of the portfolio. I replaced the sample theme content with information about my education, work experience, and skills. I initially organized the homepage similarly to a resume, with my summary followed by work experience, education, projects, and skills. As I completed additional assignments, I moved the Projects section directly below my summary to make my analytical work easier to find.
 
 For work experience, I included my role helping manage my family's landscaping business, as well as my sales and retail experience. Under education, I included my studies at CSUSM and UC Berkeley. 
 

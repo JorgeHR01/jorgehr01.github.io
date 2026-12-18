@@ -1,4 +1,4 @@
-# My jorgehr01GitHub.io site 
+# Jorge Hernandez Ramirez | Supply Chain Analytics Portfolio
 
 Welcome to my personal website! This site is hosted on GitHub Pages.
 

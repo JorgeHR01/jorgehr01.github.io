@@ -35,7 +35,7 @@ How much inventory should we keep on hand to cover uncertain demand during reple
 
 ### Step 5 · Calculate three service targets
 
-**Assignment 2, Q2.** We multiplied each product’s order quantity standard deviation by the square root of its average lead time and the z-score for each service target. We also checked the results against estimates based on observed order quantiles.
+**Assignment 2, Q2.** We calculated safety stock for each SKU by multiplying the standard deviation of its order quantities by the square root of its average lead time and the z-score corresponding to each service level. We then compared these results with an empirical method based on historical order quantities. For example, at the 95% service level, we subtracted the average order quantity from the 95th percentile and multiplied the difference by the square root of the average lead time.
 
 | Target | Normal model | Empirical |
 | --- | ---: | ---: |
@@ -47,7 +47,7 @@ How much inventory should we keep on hand to cover uncertain demand during reple
 
 ### Step 6 · Test whether one buffer would work
 
-**Assignment 2, Q3 and extension.** The normal model’s 95% mean was 106.42 units, but its median was only 46.91. Applying the mean to every product would put 153 SKUs below their individual estimates. Excluding 1,445 zero-quantity orders lowered that mean to 105.58 units, a change of 0.84 units.
+**Assignment 2, Q3 and extension.** At the 95% service level, the normal model produced an average safety stock estimate of 106.42 units per SKU, while the median was 46.91 units. If we had applied the average of 106.42 units to all 375 SKUs, 153 would have had less safety stock than their individual estimates and the remaining 222 would have had more. We also examined the effect of excluding the 1,445 zero-quantity orders, which lowered the average safety stock estimate to 105.58 units.
 
 The smallest normal estimate was 32.94 units for `FE8A9BBE`. For `084B19C4`, the largest, the normal estimate was 353.14 units and the empirical estimate was 279.63. When we compared the orders for this SKU, the average quantity was 9.72 units for a 14-day lead time, 23.12 units for 21 days and 90.78 units for 28 days. Given that difference, I would calculate safety stock separately for each lead time. I would also test daily demand before using the course calculation for purchasing, since it combines per-order variability with lead time in days.
 
