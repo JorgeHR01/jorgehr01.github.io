@@ -11,7 +11,7 @@ How much inventory should we keep on hand to cover uncertain demand during reple
 
 [Open the OM 620 assignments repository](https://github.com/JorgeHR01/OM-620-Assignments)
 
-[Combined notebook for Assignments 1 and 2](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/notebook/assignments_1_and_2.ipynb) · [Transactions](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/data/transaction_data.csv) · [Field definitions](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/data/meta_data.csv)
+[Combined notebook for Assignments 1 and 2](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/notebook/assignments_1_and_2.ipynb) · [Transaction Data](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/data/transaction_data.csv) · [Definitions](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/data/meta_data.csv)
 
 [Assignment 3 notebook](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/notebook/assignment_3.ipynb) · [SQL queries](https://github.com/JorgeHR01/OM-620-Assignments/tree/main/queries) · [SQLite database](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/data/inventory_management.db)
 
