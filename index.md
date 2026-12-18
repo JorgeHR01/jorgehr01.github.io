@@ -16,7 +16,7 @@ I am pursuing a Master of Science in Supply Chain Analytics at California State 
 - [Transportation Cost Estimation and Forecasting · OM 621](/om621_assignments/)  
   I used Python and Power BI to study invoice delays and forecast freight costs by shipping month.
 - [Safety Stock Calculation · OM 620](/om620_assignments/)  
-  Our team compared safety stock estimates for 375 products at three service levels.
+  Our team used SQL and Python to estimate safety stock for products with varying demand and production lead times.
 - [How I Built My GitHub Pages E-Portfolio](/eportfolio_guide/)  
   My step-by-step guide to setting up this site with GitHub Pages and Markdown.
 

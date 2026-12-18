@@ -5,13 +5,15 @@ title: Safety Stock Calculation
 
 # Safety Stock Calculation
 
-*OM 620 · Assignments 1 and 2*
+*OM 620 · Assignments 1, 2 and 3*
 
-How much inventory should we keep on hand to cover uncertain demand during replenishment? At a 95% service target, our normal model’s estimates ranged from **32.94 to 353.14 units per SKU**. Two products with different ordering patterns could need very different buffers.
+How much inventory should we keep on hand to cover uncertain demand during replenishment? In Assignment 2, our normal model’s estimates at a 95% service target ranged from **32.94 to 353.14 units per SKU**. Two products with different ordering patterns could need very different buffers.
 
 [Open the OM 620 assignments repository](https://github.com/JorgeHR01/OM-620-Assignments)
 
-[Combined notebook](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/notebook/assignments_1_and_2.ipynb) · [Transactions](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/data/transaction_data.csv) · [Field definitions](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/data/meta_data.csv)
+[Combined notebook for Assignments 1 and 2](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/notebook/assignments_1_and_2.ipynb) · [Transactions](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/data/transaction_data.csv) · [Field definitions](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/data/meta_data.csv)
+
+[Assignment 3 notebook](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/notebook/assignment_3.ipynb) · [SQL queries](https://github.com/JorgeHR01/OM-620-Assignments/tree/main/queries) · [SQLite database](https://github.com/JorgeHR01/OM-620-Assignments/blob/main/data/inventory_management.db)
 
 ## From transactions to stocked products
 
@@ -49,6 +51,18 @@ How much inventory should we keep on hand to cover uncertain demand during reple
 
 **Assignment 2, Q3 and extension.** At the 95% service level, the normal model produced an average safety stock estimate of 106.42 units per SKU, while the median was 46.91 units. If we had applied the average of 106.42 units to all 375 SKUs, 153 would have had less safety stock than their individual estimates and the remaining 222 would have had more. We also examined the effect of excluding the 1,445 zero-quantity orders, which lowered the average safety stock estimate to 105.58 units.
 
-The smallest normal estimate was 32.94 units for `FE8A9BBE`. For `084B19C4`, the largest, the normal estimate was 353.14 units and the empirical estimate was 279.63. When we compared the orders for this SKU, the average quantity was 9.72 units for a 14-day lead time, 23.12 units for 21 days and 90.78 units for 28 days. Given that difference, I would calculate safety stock separately for each lead time. I would also test daily demand before using the course calculation for purchasing, since it combines per-order variability with lead time in days.
+The smallest normal estimate was 32.94 units for `FE8A9BBE`. For `084B19C4`, the largest, the normal estimate was 353.14 units and the empirical estimate was 279.63. When we compared the orders for this SKU, the average quantity was 9.72 units for a 14-day lead time, 23.12 units for 21 days and 90.78 units for 28 days. Given that difference, I would calculate safety stock separately for each lead time. Since lead time was measured in days, we also wanted to see how using daily demand would affect our estimates.
+
+## Using SQL and Python to calculate safety stock
+
+### Step 7 · Check for repeated orders
+
+**Assignment 3, Q1–2.** We used SQL to combine three years of orders from a separate database and calculate how many days each production order took. In Python, we found that one order for 101 units appeared nine times because its SKU matched nine records. After selecting finished goods made to stock, we counted each order ID once. This left **381,797 orders for 281 SKUs**. Counting the repeated rows would have overstated demand by about **78%**.
+
+### Step 8 · Account for changes in daily demand and lead time
+
+**Assignment 3, Q3.** For each SKU, we added up the units ordered each day and counted days without orders as zero demand. We used the variation in daily demand and production lead time to estimate safety stock at 80%, 90% and 95% service levels.
+
+Why did we switch to daily demand? One product, `0F77CE34`, averaged 99 units per order but 555 units per day. At the 95% target, its safety stock estimate was **230.81 units** when we used demand per order and **2,121.05 units** when we used daily demand.
 
 [How to reproduce the results](https://github.com/JorgeHR01/OM-620-Assignments#running-the-notebook) · [Back to my portfolio](/)
